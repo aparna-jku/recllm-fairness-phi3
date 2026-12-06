@@ -3,7 +3,7 @@
 MSc Artificial Intelligence thesis, Johannes Kepler University Linz (JKU)
 **Student:** Aparna Krishna (K12353359)
 **Supervisor:** Deepak Kumar
-**Based on:** Deldjoo (2025), *[PAPER TITLE]*, ACM Transactions on Recommender Systems (TORS)
+**Based on:** Deldjoo (2025), *Understanding Biases in ChatGPT-based Recommender Systems: Provider Fairness, Temporal Stability, and Recency*, ACM Transactions on Recommender Systems (TORS)
 
 ## Status
 
