@@ -1,31 +1,4 @@
-# Python
+data/
+results/*/matched/
 __pycache__/
-*.py[cod]
-*.egg-info/
-dist/
-build/
-.env
-venv/
-.venv/
-
-# Jupyter
 .ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# Data — do not commit raw data (instructions in data/README.md)
-data/*.csv
-data/*.tsv
-data/*.json
-!data/README.md
-
-# Large result files — commit only summary
-results/phi3_experiment_final.csv
-results/phi3_experiment_scored.csv
-
-# OS
-.DS_Store
-Thumbs.db
-
-# IDE
-.vscode/
-.idea/
